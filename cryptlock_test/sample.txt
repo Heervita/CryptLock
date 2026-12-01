@@ -1,0 +1,5 @@
+CRYPTLOCK TEST FILE
+
+This file contains confidential hospital patient information.
+Patient ID: P1001
+Test purpose: AES-256 encryption and decryption.
