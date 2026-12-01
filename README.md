@@ -3,9 +3,6 @@
 
 A Python-based desktop application for password-protected file encryption and decryption using **AES-256-GCM**, featuring an educational **AES-ECB vs AES-CBC comparison**, cloud database integration, and security activity logging.
 
-<p align="center">
-  <img src="assets/dashboard.png" width="850" alt="CRYPTLOCK Dashboard">
-</p>
 
 <p align="center">
   <b>Secure File Encryption | Cryptographic Mode Comparison | Activity Monitoring</b>
